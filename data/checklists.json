@@ -1,0 +1,427 @@
+{
+ "last_verified": "2026-12-13",
+ "note": "Office steps are practice reminders, not legal propositions.",
+ "lists": [
+  {
+   "id": "habeas",
+   "title": "Habeas corpus (s.491 Cr.P.C.)",
+   "last_verified": "2026-12-12",
+   "steps": [
+    {
+     "id": "h1",
+     "title": "Forum: High Court",
+     "text": "Discretionary power: the High Court \"may, whenever it thinks fit, direct\".",
+     "source_url": "https://data.jpp.org.pk/ur/entity/tixyqtmkqik?page=171",
+     "checked_on": "2026-12-12",
+     "status": "verified"
+    },
+    {
+     "id": "h2",
+     "title": "Forum: Sessions Judge",
+     "text": "Only clauses (a) and (b), and only where empowered by High Court Gazette order under s.491(1A).",
+     "source_url": "https://data.jpp.org.pk/ur/entity/tixyqtmkqik?page=172",
+     "checked_on": "2026-12-12",
+     "status": "verified"
+    },
+    {
+     "id": "h3",
+     "title": "Punjab empowerment date",
+     "text": "LHC empowered Sessions Judges on 1 April 2002 under Ordinance VIII of 2002 (Dawn, 2 April 2002). Check the current notification.",
+     "source_url": "https://www.dawn.com/news/28156",
+     "checked_on": "2026-12-12",
+     "status": "partly_verified"
+    },
+    {
+     "id": "h4",
+     "title": "Preventive detention excluded",
+     "text": "s.491 does not apply to persons detained under a preventive detention law.",
+     "source_url": "https://data.jpp.org.pk/ur/entity/tixyqtmkqik?page=172",
+     "checked_on": "2026-12-12",
+     "status": "verified"
+    },
+    {
+     "id": "h5",
+     "title": "Public or private custody",
+     "text": "Release can be ordered from \"public or private custody\".",
+     "source_url": "https://data.jpp.org.pk/ur/entity/tixyqtmkqik?page=171",
+     "checked_on": "2026-12-12",
+     "status": "verified"
+    },
+    {
+     "id": "h6",
+     "title": "Minors: not a guardianship remedy",
+     "text": "s.491 is not for declaring a guardian; final custody is for the Guardian Court (Naziha Ghazali, 2001 SCMR 1782, as quoted by the SHC).",
+     "source_url": "https://caselaw.shc.gov.pk/caselaw/view-file/MTI0MDAwY2Ztcy1kYzgz",
+     "checked_on": "2026-12-12",
+     "status": "partly_verified"
+    },
+    {
+     "id": "h7",
+     "title": "Minors: limited use",
+     "text": "Used sparingly, for example where a very young child was recently removed; interim custody only (Mst. Nadia Perveen, PLD 2012 SC 758, as quoted by the SHC).",
+     "source_url": "https://caselaw.shc.gov.pk/caselaw/view-file/MTI0MDAwY2Ztcy1kYzgz",
+     "checked_on": "2026-12-12",
+     "status": "partly_verified"
+    }
+   ],
+   "office_steps": [
+    "Note the detainee, place of detention, detaining person or agency, and last sighting.",
+    "Collect proof of relationship or right to custody.",
+    "Prepare the petition with affidavit in the form the court requires."
+   ]
+  },
+  {
+   "id": "bail497",
+   "title": "Post-arrest bail (s.497 Cr.P.C.)",
+   "last_verified": "2026-12-12",
+   "steps": [
+    {
+     "id": "b1",
+     "title": "Prohibitory clause",
+     "text": "Offences punishable with death, imprisonment for life or ten years: no release where \"reasonable grounds for believing\" guilt appear.",
+     "source_url": "https://data.jpp.org.pk/ur/entity/tixyqtmkqik?page=174",
+     "checked_on": "2026-12-12",
+     "status": "verified"
+    },
+    {
+     "id": "b2",
+     "title": "Outside the prohibitory clause",
+     "text": "Grant is the rule and refusal the exception (Tariq Bashir PLD 1995 SC 34; Muhammad Tanveer PLD 2017 SC 733; Iftikhar Ahmad PLD 2021 SC 799). Read in secondary sources only.",
+     "source_url": "https://caselaw.shc.gov.pk/caselaw/view-file/MjE2ODUzY2Ztcy1kYzgz",
+     "checked_on": "2026-12-12",
+     "status": "partly_verified"
+    },
+    {
+     "id": "b3",
+     "title": "Grounds for refusal",
+     "text": "Risk of abscondence, tampering with evidence or witnesses, or repeating the offence (Iftikhar Ahmad, as reported).",
+     "source_url": "https://www.dawn.com/news/1635933",
+     "checked_on": "2026-12-12",
+     "status": "partly_verified"
+    },
+    {
+     "id": "b4",
+     "title": "Expected counter-argument",
+     "text": "\"Not a rule of universal application\": Shameel Ahmed v. The State, 2009 SCMR 174. Answer on the facts.",
+     "source_url": "https://pakistancaselaw.com/case/127839/shameel-ahmed-vs-the-state-2009-scmr-174",
+     "checked_on": "2026-12-12",
+     "status": "verified"
+    },
+    {
+     "id": "b5",
+     "title": "Women, under sixteen, sick or infirm",
+     "text": "The court \"may direct\" release even within the prohibitory clause.",
+     "source_url": "https://data.jpp.org.pk/ur/entity/tixyqtmkqik?page=174",
+     "checked_on": "2026-12-12",
+     "status": "verified"
+    },
+    {
+     "id": "b6",
+     "title": "Women accused",
+     "text": "Bail as a rule, refusal as an exception, \"irrespective of the category of the offence\" (Mst. Ghazala, applying Tahira Batool PLD 2022 SC 764).",
+     "source_url": "https://www.pljlawsite.com/html/PLJ2023SCC238.htm",
+     "checked_on": "2026-12-12",
+     "status": "verified"
+    },
+    {
+     "id": "b7",
+     "title": "Further inquiry",
+     "text": "Where only grounds for further inquiry exist, the accused shall be released on bail.",
+     "source_url": "https://data.jpp.org.pk/ur/entity/tixyqtmkqik?page=175",
+     "checked_on": "2026-12-12",
+     "status": "verified"
+    },
+    {
+     "id": "b8",
+     "title": "Statutory release for delay",
+     "text": "Periods differ by offence and for women; amended 2011; exclusions apply. Read the current provisos first.",
+     "source_url": "https://data.jpp.org.pk/ur/entity/tixyqtmkqik?page=174",
+     "checked_on": "2026-12-12",
+     "status": "partly_verified"
+    },
+    {
+     "id": "b9",
+     "title": "Reasons and bond",
+     "text": "Reasons in writing (s.497(3)); bond \"not be excessive\" (s.498).",
+     "source_url": "https://data.jpp.org.pk/ur/entity/tixyqtmkqik?page=175",
+     "checked_on": "2026-12-12",
+     "status": "verified"
+    }
+   ],
+   "office_steps": [
+    "Get the FIR, police station, sections and stage of the case.",
+    "Bring certified copies of the FIR and any earlier bail orders.",
+    "Have the surety's documents ready."
+   ]
+  },
+  {
+   "id": "bail498",
+   "title": "Pre-arrest bail (s.498 Cr.P.C.)",
+   "last_verified": "2026-12-12",
+   "steps": [
+    {
+     "id": "p1",
+     "title": "Personal presence",
+     "text": "s.498A bars bail for a person not in custody, not present in court, or with no registered case.",
+     "source_url": "https://data.jpp.org.pk/ur/entity/tixyqtmkqik?page=175",
+     "checked_on": "2026-12-12",
+     "status": "verified"
+    },
+    {
+     "id": "p2",
+     "title": "Extraordinary relief",
+     "text": "Not a substitute for post-arrest bail (Rana Muhammad Arshad, PLD 2009 SC 427; confirm the reporter in your library).",
+     "source_url": "https://pcps.punjab.gov.pk/system/files/PLD%202009%20Supreme%20Court%20427.pdf",
+     "checked_on": "2026-12-12",
+     "status": "verified"
+    },
+    {
+     "id": "p3",
+     "title": "Merits and further inquiry",
+     "text": "Reasonable grounds of innocence or further inquiry must be shown.",
+     "source_url": "https://pcps.punjab.gov.pk/system/files/PLD%202009%20Supreme%20Court%20427.pdf",
+     "checked_on": "2026-12-12",
+     "status": "verified"
+    },
+    {
+     "id": "p4",
+     "title": "Mala fides and humiliation",
+     "text": "Arrest sought for ulterior motives, \"particularly on the part of the police\", causing irreparable humiliation.",
+     "source_url": "https://pcps.punjab.gov.pk/system/files/PLD%202009%20Supreme%20Court%20427.pdf",
+     "checked_on": "2026-12-12",
+     "status": "verified"
+    },
+    {
+     "id": "p5",
+     "title": "Sessions Court first",
+     "text": "Approach the Court of Session first unless there is reasonable cause to go to the High Court.",
+     "source_url": "https://pcps.punjab.gov.pk/system/files/PLD%202009%20Supreme%20Court%20427.pdf",
+     "checked_on": "2026-12-12",
+     "status": "verified"
+    },
+    {
+     "id": "p6",
+     "title": "Used sparingly",
+     "text": "Exceptional relief, exercised sparingly (Khair Muhammad, 2021 SCMR 130, as quoted by the SHC).",
+     "source_url": "https://caselaw.shc.gov.pk/caselaw/view-file/MjUzNjg4Y2Ztcy1kYzgz",
+     "checked_on": "2026-12-12",
+     "status": "partly_verified"
+    }
+   ],
+   "office_steps": [
+    "The applicant attends court in person on every date.",
+    "Bring the FIR copy and proof of the mala fides alleged."
+   ]
+  },
+  {
+   "id": "acquittal",
+   "title": "Appeal against acquittal (s.417 Cr.P.C.)",
+   "last_verified": "2026-12-12",
+   "steps": [
+    {
+     "id": "a1",
+     "title": "State appeal",
+     "text": "Provincial Government directs the Public Prosecutor to appeal to the High Court.",
+     "source_url": "https://data.jpp.org.pk/ur/entity/tixyqtmkqik?page=156",
+     "checked_on": "2026-12-12",
+     "status": "verified"
+    },
+    {
+     "id": "a2",
+     "title": "Time for the State",
+     "text": "Six months from the order (Limitation Act, Art. 157).",
+     "source_url": "https://khalidzafar.com/wp-content/files_mf/1527158455LimitationAct1908.pdf",
+     "checked_on": "2026-12-12",
+     "status": "verified"
+    },
+    {
+     "id": "a3",
+     "title": "Aggrieved person",
+     "text": "\"may, within thirty days, file an appeal\" (s.417(2A)).",
+     "source_url": "https://data.jpp.org.pk/ur/entity/tixyqtmkqik?page=156",
+     "checked_on": "2026-12-12",
+     "status": "verified"
+    },
+    {
+     "id": "a4",
+     "title": "Complaint cases",
+     "text": "Special leave of the High Court; not entertained after \"sixty days\" (s.417(3)).",
+     "source_url": "https://data.jpp.org.pk/ur/entity/tixyqtmkqik?page=156",
+     "checked_on": "2026-12-12",
+     "status": "verified"
+    },
+    {
+     "id": "a5",
+     "title": "Copy time",
+     "text": "Exclude the first day and copy time (s.12). Whether copy time applies to the 30 and 60 day periods is not verified: count without it.",
+     "source_url": "https://khalidzafar.com/wp-content/files_mf/1527158455LimitationAct1908.pdf",
+     "checked_on": "2026-12-12",
+     "status": "partly_verified"
+    }
+   ],
+   "office_steps": [
+    "Apply for the certified copy on the day of the order and note the dates."
+   ]
+  },
+  {
+   "id": "khula",
+   "title": "Khula suit (Family Courts Act 1964, Punjab)",
+   "last_verified": "2026-12-13",
+   "steps": [
+    {
+     "id": "k1",
+     "title": "Forum: Family Court",
+     "text": "Exclusive jurisdiction; Schedule: \"Dissolution of marriage including Khula\".",
+     "source_url": "https://pakistancode.gov.pk/pdffiles/administratorf08eaec19066a65a1b82cb4ad49feb4d.pdf",
+     "checked_on": "2026-12-13",
+     "status": "verified"
+    },
+    {
+     "id": "k2",
+     "title": "Wife's residence",
+     "text": "Court where the wife \"ordinarily resides\" also has jurisdiction for dissolution or dower (r.6).",
+     "source_url": "https://sja.gos.pk/assets/Updated_Laws/West%20Pakistan%20Family%20Court%20Rules,1965..pdf",
+     "checked_on": "2026-12-13",
+     "status": "partly_verified"
+    },
+    {
+     "id": "k3",
+     "title": "Join claims",
+     "text": "Dowry, maintenance, dower, personal property, custody and visitation may be joined (s.7(2) proviso).",
+     "source_url": "https://pakistancode.gov.pk/pdffiles/administratorf08eaec19066a65a1b82cb4ad49feb4d.pdf",
+     "checked_on": "2026-12-13",
+     "status": "verified"
+    },
+    {
+     "id": "k4",
+     "title": "Khula or DMMA ground",
+     "text": "Khula needs no ground but dower is forgone; a proved DMMA ground protects dower (Ibrahim Khan, PLD 2024 SC 645, as quoted by the PHC).",
+     "source_url": "https://www.peshawarhighcourt.gov.pk/PHCCMS/judgments/W.P-No.-8397-P-of-2026.pdf",
+     "checked_on": "2026-12-13",
+     "status": "partly_verified"
+    },
+    {
+     "id": "k5",
+     "title": "Only if sought",
+     "text": "No khula decree unless the wife sought it, expressly or impliedly (Faryal Maqsood, PLD 2025 SC 262; Naila Javed, PLD 2026 SC 302, as quoted by the PHC).",
+     "source_url": "https://www.peshawarhighcourt.gov.pk/PHCCMS/judgments/W.P-No.-8397-P-of-2026.pdf",
+     "checked_on": "2026-12-13",
+     "status": "partly_verified"
+    },
+    {
+     "id": "k6",
+     "title": "Timeline",
+     "text": "Appearance within 15 days; written statement on that date, up to 15 more days for sufficient reasons; otherwise defence struck off (Punjab ss.8, 9).",
+     "source_url": "https://pap.gov.pk/uploads/bills/billpassed_2015_14.pdf",
+     "checked_on": "2026-12-13",
+     "status": "verified"
+    },
+    {
+     "id": "k7",
+     "title": "Decree on failed reconciliation",
+     "text": "Decree to be passed immediately if reconciliation fails (Punjab s.10(5); federal proviso to s.10(4)).",
+     "source_url": "https://pap.gov.pk/uploads/bills/billpassed_2015_14.pdf",
+     "checked_on": "2026-12-13",
+     "status": "verified"
+    },
+    {
+     "id": "k8",
+     "title": "Dower on khula: check first",
+     "text": "The 2015 Punjab dower rule (s.10(5)-(6)) was reported struck down by the FSC in 2022. Current status and any appeal not verified.",
+     "source_url": "https://tribune.com.pk/story/2345805/no-haq-e-mahr-in-case-of-khula-rules-fsc",
+     "checked_on": "2026-12-13",
+     "status": "partly_verified"
+    },
+    {
+     "id": "k9",
+     "title": "Interim maintenance",
+     "text": "Fixed on the defendant's first appearance; payable by the 14th; non-payment strikes off the defence (Punjab s.17A).",
+     "source_url": "https://pap.gov.pk/uploads/bills/billpassed_2015_14.pdf",
+     "checked_on": "2026-12-13",
+     "status": "verified"
+    },
+    {
+     "id": "k10",
+     "title": "Six-month disposal",
+     "text": "Decide within six months; a party may then apply to the High Court (s.12A).",
+     "source_url": "https://pakistancode.gov.pk/pdffiles/administratorf08eaec19066a65a1b82cb4ad49feb4d.pdf",
+     "checked_on": "2026-12-13",
+     "status": "partly_verified"
+    },
+    {
+     "id": "k11",
+     "title": "Decree to Arbitration Council",
+     "text": "Certified copy sent to the Chairman within three days (Punjab s.21-B).",
+     "source_url": "https://pap.gov.pk/uploads/bills/billpassed_2015_14.pdf",
+     "checked_on": "2026-12-13",
+     "status": "verified"
+    }
+   ],
+   "office_steps": [
+    "Collect the Nikahnama, CNICs, date of marriage and children's details.",
+    "Record dower (prompt and deferred, paid and unpaid) and the dowry list.",
+    "Take written instructions on khula against a DMMA ground, and on dower.",
+    "Prepare the client for the reconciliation hearing."
+   ]
+  },
+  {
+   "id": "familyappeal",
+   "title": "Family appeal (s.14, Punjab)",
+   "last_verified": "2026-12-13",
+   "steps": [
+    {
+     "id": "f1",
+     "title": "Forum",
+     "text": "High Court if the Family Court was a District or Additional District Judge (or equivalent); otherwise the District Court (s.14(1)).",
+     "source_url": "https://pakistancode.gov.pk/pdffiles/administratorf08eaec19066a65a1b82cb4ad49feb4d.pdf",
+     "checked_on": "2026-12-13",
+     "status": "verified"
+    },
+    {
+     "id": "f2",
+     "title": "Dissolution decrees",
+     "text": "No appeal, except where dissolution was on the DMMA s.2(viii)(a) ground (s.14(2)).",
+     "source_url": "https://pakistancode.gov.pk/pdffiles/administratorf08eaec19066a65a1b82cb4ad49feb4d.pdf",
+     "checked_on": "2026-12-13",
+     "status": "verified"
+    },
+    {
+     "id": "f3",
+     "title": "Money thresholds",
+     "text": "No appeal at or below Rs.100,000 (dower or dowry) or Rs.5,000 a month (maintenance) in Punjab. Confirm the clause numbering.",
+     "source_url": "https://pap.gov.pk/uploads/bills/billpassed_2015_14.pdf",
+     "checked_on": "2026-12-13",
+     "status": "verified"
+    },
+    {
+     "id": "f4",
+     "title": "Interim orders",
+     "text": "No appeal or revision against an interim order (s.14(3)).",
+     "source_url": "https://pakistancode.gov.pk/pdffiles/administratorf08eaec19066a65a1b82cb4ad49feb4d.pdf",
+     "checked_on": "2026-12-13",
+     "status": "verified"
+    },
+    {
+     "id": "f5",
+     "title": "Thirty days",
+     "text": "\"within thirty days of the passing of the decree or decision\", excluding copy time (r.22). The rule names the High Court; District Court appeals not verified.",
+     "source_url": "https://sja.gos.pk/assets/Updated_Laws/West%20Pakistan%20Family%20Court%20Rules,1965..pdf",
+     "checked_on": "2026-12-13",
+     "status": "partly_verified"
+    },
+    {
+     "id": "f6",
+     "title": "Four months",
+     "text": "The appellate court is to decide the appeal within four months (s.14(4)).",
+     "source_url": "https://pakistancode.gov.pk/pdffiles/administratorf08eaec19066a65a1b82cb4ad49feb4d.pdf",
+     "checked_on": "2026-12-13",
+     "status": "verified"
+    }
+   ],
+   "office_steps": [
+    "Note the decree date and the dates the copy was applied for and delivered.",
+    "Where no appeal lies, consider whether a constitutional petition is available. No authority is verified here."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "official": [
+  {
+   "id": "pakcode",
+   "title": "Pakistan Code",
+   "text": "Federal laws, Ministry of Law and Justice.",
+   "source_url": "https://pakistancode.gov.pk/",
+   "checked_on": "2026-12-12",
+   "status": "partly_verified",
+   "note": "Could not be opened from the research tool on 12 Dec 2026; check on your device."
+  },
+  {
+   "id": "punjabcode",
+   "title": "Punjab Laws portal",
+   "text": "Provincial laws of Punjab.",
+   "source_url": "https://punjabcode.punjab.gov.pk/",
+   "checked_on": "2026-12-12",
+   "status": "partly_verified",
+   "note": "Could not be opened from the research tool on 12 Dec 2026; check on your device."
+  },
+  {
+   "id": "lhc",
+   "title": "Lahore High Court",
+   "text": "Reported judgments, cause lists, Rules and Orders.",
+   "source_url": "https://lhc.gov.pk/",
+   "checked_on": "2026-12-12",
+   "status": "verified"
+  },
+  {
+   "id": "scp",
+   "title": "Supreme Court of Pakistan",
+   "text": "Judgments and cause lists.",
+   "source_url": "https://www.supremecourt.gov.pk/",
+   "checked_on": "2026-12-12",
+   "status": "partly_verified"
+  },
+  {
+   "id": "shc",
+   "title": "Sindh High Court case law portal",
+   "text": "Orders and judgments of the SHC.",
+   "source_url": "https://caselaw.shc.gov.pk/",
+   "checked_on": "2026-12-12",
+   "status": "verified"
+  }
+ ],
+ "citations": [
+  {
+   "id": "c_shameel",
+   "title": "Shameel Ahmed v. The State, 2009 SCMR 174",
+   "text": "Bail outside the prohibitory clause is \"not a rule of universal application\".",
+   "source_url": "https://pakistancaselaw.com/case/127839/shameel-ahmed-vs-the-state-2009-scmr-174",
+   "checked_on": "2026-12-12",
+   "status": "verified"
+  },
+  {
+   "id": "c_ghazala",
+   "title": "Mst. Ghazala v. The State, PLJ 2023 SC (Cr.C.) 238",
+   "text": "Women accused: bail as a rule irrespective of the category of offence.",
+   "source_url": "https://www.pljlawsite.com/html/PLJ2023SCC238.htm",
+   "checked_on": "2026-12-12",
+   "status": "verified"
+  },
+  {
+   "id": "c_rma",
+   "title": "Rana Muhammad Arshad v. Muhammad Rafique, PLD 2009 SC 427",
+   "text": "Test for pre-arrest bail. Confirm the reporter (PLD or SCMR) in your library.",
+   "source_url": "https://pcps.punjab.gov.pk/system/files/PLD%202009%20Supreme%20Court%20427.pdf",
+   "checked_on": "2026-12-12",
+   "status": "verified"
+  },
+  {
+   "id": "c_javaid",
+   "title": "Dr. Muhammad Javaid Shafi v. Syed Rashid Arshad, PLD 2015 SC 212",
+   "text": "Cancellation suits fall under Art. 91 (3 years); main relief decides limitation.",
+   "source_url": "https://ibc.org.pk/wp-content/uploads/2025/03/P-L-D-2015-Supreme-Court-212.pdf",
+   "checked_on": "2026-12-12",
+   "status": "verified"
+  },
+  {
+   "id": "c_tariq",
+   "title": "Tariq Bashir v. The State, PLD 1995 SC 34",
+   "text": "Outside the prohibitory clause, bail is the rule. Full text not read.",
+   "source_url": "https://pcps.punjab.gov.pk/node/264",
+   "checked_on": "2026-12-12",
+   "status": "partly_verified"
+  },
+  {
+   "id": "c_tahira",
+   "title": "Tahira Batool v. The State, PLD 2022 SC 764",
+   "text": "First proviso cases: bail as a rule. Read through Mst. Ghazala only.",
+   "source_url": "https://www.pljlawsite.com/html/PLJ2023SCC238.htm",
+   "checked_on": "2026-12-12",
+   "status": "partly_verified"
+  },
+  {
+   "id": "c_tanveer",
+   "title": "Muhammad Tanveer v. The State, PLD 2017 SC 733",
+   "text": "Bail the rule outside the prohibitory clause; binding on all courts. Read through an SHC order.",
+   "source_url": "https://caselaw.shc.gov.pk/caselaw/view-file/MjE2ODUzY2Ztcy1kYzgz",
+   "checked_on": "2026-12-12",
+   "status": "partly_verified"
+  },
+  {
+   "id": "c_iftikhar",
+   "title": "Iftikhar Ahmad v. The State, PLD 2021 SC 799",
+   "text": "Refusal only on recognised grounds. Read through a news report.",
+   "source_url": "https://www.dawn.com/news/1635933",
+   "checked_on": "2026-12-12",
+   "status": "partly_verified"
+  },
+  {
+   "id": "c_naziha",
+   "title": "Naziha Ghazali, 2001 SCMR 1782",
+   "text": "s.491 not for declaring a guardian. Read through an SHC order.",
+   "source_url": "https://caselaw.shc.gov.pk/caselaw/view-file/MTI0MDAwY2Ztcy1kYzgz",
+   "checked_on": "2026-12-12",
+   "status": "partly_verified"
+  },
+  {
+   "id": "c_nadia",
+   "title": "Mst. Nadia Perveen, PLD 2012 SC 758",
+   "text": "s.491 in custody of minors only in limited cases. Read through an SHC order.",
+   "source_url": "https://caselaw.shc.gov.pk/caselaw/view-file/MTI0MDAwY2Ztcy1kYzgz",
+   "checked_on": "2026-12-12",
+   "status": "partly_verified"
+  },
+  {
+   "id": "c_khair",
+   "title": "Khair Muhammad v. The State, 2021 SCMR 130",
+   "text": "Pre-arrest bail exceptional and used sparingly. Read through an SHC order.",
+   "source_url": "https://caselaw.shc.gov.pk/caselaw/view-file/MjUzNjg4Y2Ztcy1kYzgz",
+   "checked_on": "2026-12-12",
+   "status": "partly_verified"
+  },
+  {
+   "id": "c_ibrahim",
+   "title": "Ibrahim Khan v. Mst. Sima Khan, PLD 2024 SC 645",
+   "text": "Khula and DMMA dissolution differ in grounds, dower and procedure (as quoted by the PHC).",
+   "source_url": "https://www.peshawarhighcourt.gov.pk/PHCCMS/judgments/W.P-No.-8397-P-of-2026.pdf",
+   "checked_on": "2026-12-13",
+   "status": "partly_verified"
+  },
+  {
+   "id": "c_faryal",
+   "title": "Dr. Faryal Maqsood v. Khurram Shehzad Durrani, PLD 2025 SC 262",
+   "text": "No khula decree unless the wife sought it, expressly or impliedly (as quoted by the PHC).",
+   "source_url": "https://www.peshawarhighcourt.gov.pk/PHCCMS/judgments/W.P-No.-8397-P-of-2026.pdf",
+   "checked_on": "2026-12-13",
+   "status": "partly_verified"
+  },
+  {
+   "id": "c_naila",
+   "title": "Mst. Naila Javed v. Nasir Khan, PLD 2026 SC 302",
+   "text": "Courts should not convert a demand for divorce into khula on their own motion (as quoted by the PHC).",
+   "source_url": "https://www.peshawarhighcourt.gov.pk/PHCCMS/judgments/W.P-No.-8397-P-of-2026.pdf",
+   "checked_on": "2026-12-13",
+   "status": "partly_verified"
+  },
+  {
+   "id": "c_fsc2022",
+   "title": "Federal Shariat Court, 28 Feb 2022 (khula and dower)",
+   "text": "Reported to have struck down the 2015 Punjab dower rule in khula. Judgment not read.",
+   "source_url": "https://tribune.com.pk/story/2345805/no-haq-e-mahr-in-case-of-khula-rules-fsc",
+   "checked_on": "2026-12-13",
+   "status": "partly_verified"
+  }
+ ]
+}

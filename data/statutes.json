@@ -1,0 +1,189 @@
+{
+ "note": "Statute text is summarised; short quoted phrases only. Read the official text before relying on any entry.",
+ "limitation_articles": [
+  {
+   "id": "art120",
+   "title": "Article 120: suit with no period provided elsewhere",
+   "text": "Six years from when the right to sue accrues.",
+   "source_url": "https://khalidzafar.com/wp-content/files_mf/1527158455LimitationAct1908.pdf",
+   "checked_on": "2026-12-12",
+   "status": "verified",
+   "period": 6,
+   "unit": "years",
+   "trigger": "When the right to sue accrues",
+   "trigger_label": "Date the right to sue accrued"
+  },
+  {
+   "id": "art91",
+   "title": "Article 91: cancel or set aside an instrument",
+   "text": "Three years from when the facts entitling the plaintiff to cancellation become known to the plaintiff. Where cancellation is the main relief, Art. 91 governs (PLD 2015 SC 212).",
+   "source_url": "https://khalidzafar.com/wp-content/files_mf/1527158455LimitationAct1908.pdf",
+   "checked_on": "2026-12-12",
+   "status": "verified",
+   "period": 3,
+   "unit": "years",
+   "trigger": "When the facts entitling cancellation become known to the plaintiff",
+   "trigger_label": "Date the facts became known"
+  },
+  {
+   "id": "art92",
+   "title": "Article 92: declare forgery of an instrument issued or registered",
+   "text": "Three years from when the issue or registration becomes known to the plaintiff.",
+   "source_url": "https://khalidzafar.com/wp-content/files_mf/1527158455LimitationAct1908.pdf",
+   "checked_on": "2026-12-12",
+   "status": "verified",
+   "period": 3,
+   "unit": "years",
+   "trigger": "When the issue or registration becomes known to the plaintiff",
+   "trigger_label": "Date the issue or registration became known"
+  },
+  {
+   "id": "art93",
+   "title": "Article 93: declare forgery of an instrument attempted to be enforced",
+   "text": "Three years from the date of the attempt to enforce it.",
+   "source_url": "https://khalidzafar.com/wp-content/files_mf/1527158455LimitationAct1908.pdf",
+   "checked_on": "2026-12-12",
+   "status": "verified",
+   "period": 3,
+   "unit": "years",
+   "trigger": "Date of the attempt to enforce the instrument",
+   "trigger_label": "Date of the attempt to enforce"
+  },
+  {
+   "id": "art157",
+   "title": "Article 157: State appeal against acquittal (s.417(1) Cr.P.C.)",
+   "text": "Six months from the date of the order of acquittal. The LHC has refused to condone even short delays by the State (Business Recorder, 7 Jan 2024).",
+   "source_url": "https://khalidzafar.com/wp-content/files_mf/1527158455LimitationAct1908.pdf",
+   "checked_on": "2026-12-12",
+   "status": "verified",
+   "period": 6,
+   "unit": "months",
+   "trigger": "Date of the order of acquittal",
+   "trigger_label": "Date of the acquittal order"
+  }
+ ],
+ "limitation_rules": [
+  {
+   "id": "s4",
+   "title": "Limitation Act s.4: court closed on the last day",
+   "text": "Where the period ends on a day the court is closed, the filing \"may be instituted, preferred or made on the day that the Court re-opens\".",
+   "source_url": "https://khalidzafar.com/wp-content/files_mf/1527158455LimitationAct1908.pdf",
+   "checked_on": "2026-12-12",
+   "status": "verified"
+  },
+  {
+   "id": "s5",
+   "title": "Limitation Act s.5: extension on sufficient cause",
+   "text": "Applies to appeals and certain applications, not to suits.",
+   "source_url": "https://khalidzafar.com/wp-content/files_mf/1527158455LimitationAct1908.pdf",
+   "checked_on": "2026-12-12",
+   "status": "verified"
+  },
+  {
+   "id": "s12",
+   "title": "Limitation Act s.12: excluded time",
+   "text": "s.12(1): the day from which the period is reckoned is excluded. s.12(2): time to obtain a copy of the decree or order appealed from is excluded.",
+   "source_url": "https://khalidzafar.com/wp-content/files_mf/1527158455LimitationAct1908.pdf",
+   "checked_on": "2026-12-12",
+   "status": "verified"
+  },
+  {
+   "id": "s14",
+   "title": "Limitation Act s.14: proceedings in a court without jurisdiction",
+   "text": "Time spent in good faith in a court without jurisdiction may be excluded. Read the section for its conditions.",
+   "source_url": "https://khalidzafar.com/wp-content/files_mf/1527158455LimitationAct1908.pdf",
+   "checked_on": "2026-12-12",
+   "status": "partly_verified"
+  },
+  {
+   "id": "s15",
+   "title": "Limitation Act s.15: proceedings suspended",
+   "text": "Time during which proceedings were suspended by injunction or order may be excluded. Read the section for its conditions.",
+   "source_url": "https://khalidzafar.com/wp-content/files_mf/1527158455LimitationAct1908.pdf",
+   "checked_on": "2026-12-12",
+   "status": "partly_verified"
+  }
+ ],
+ "crpc": [
+  {
+   "id": "crpc491",
+   "title": "s.491 Cr.P.C.: directions of the nature of habeas corpus",
+   "text": "The High Court \"may, whenever it thinks fit, direct\" production of a person, release of a person \"illegally or improperly detained in public or private custody\", and other listed orders (clauses (a)–(f)).",
+   "source_url": "https://data.jpp.org.pk/ur/entity/tixyqtmkqik?page=171",
+   "checked_on": "2026-12-12",
+   "status": "verified"
+  },
+  {
+   "id": "crpc491_1A",
+   "title": "s.491(1A) Cr.P.C.: Sessions Judges",
+   "text": "The High Court may, by Gazette order, let a Sessions Judge or Additional Sessions Judge exercise clauses (a) and (b) within the Sessions Division. Inserted by Ordinance VIII of 2002.",
+   "source_url": "https://data.jpp.org.pk/ur/entity/tixyqtmkqik?page=172",
+   "checked_on": "2026-12-12",
+   "status": "verified"
+  },
+  {
+   "id": "crpc491_3",
+   "title": "s.491(3) Cr.P.C.: preventive detention excluded",
+   "text": "The section does not apply to persons detained under a preventive detention law.",
+   "source_url": "https://data.jpp.org.pk/ur/entity/tixyqtmkqik?page=172",
+   "checked_on": "2026-12-12",
+   "status": "verified"
+  },
+  {
+   "id": "crpc497_1",
+   "title": "s.497(1) Cr.P.C.: prohibitory clause",
+   "text": "Not to be released if there appear \"reasonable grounds for believing\" guilt of an offence punishable with death, imprisonment for life, or ten years' imprisonment.",
+   "source_url": "https://data.jpp.org.pk/ur/entity/tixyqtmkqik?page=174",
+   "checked_on": "2026-12-12",
+   "status": "verified"
+  },
+  {
+   "id": "crpc497_p1",
+   "title": "s.497(1) first proviso",
+   "text": "The court \"may direct\" release of a person under sixteen, any woman, or a sick or infirm person.",
+   "source_url": "https://data.jpp.org.pk/ur/entity/tixyqtmkqik?page=174",
+   "checked_on": "2026-12-12",
+   "status": "verified"
+  },
+  {
+   "id": "crpc497_delay",
+   "title": "s.497(1) delay provisos",
+   "text": "Release after a continuous period of detention, with different periods for capital and non-capital offences and for women, and exclusions for certain offenders. Amended in 2011. Read the current text on Pakistan Code before calculating.",
+   "source_url": "https://data.jpp.org.pk/ur/entity/tixyqtmkqik?page=174",
+   "checked_on": "2026-12-12",
+   "status": "partly_verified"
+  },
+  {
+   "id": "crpc497_2_5",
+   "title": "s.497(2)–(5) Cr.P.C.",
+   "text": "(2) further inquiry: release on bail; (3) reasons in writing; (4) release before judgment in some cases; (5) cancellation and re-arrest.",
+   "source_url": "https://data.jpp.org.pk/ur/entity/tixyqtmkqik?page=175",
+   "checked_on": "2026-12-12",
+   "status": "verified"
+  },
+  {
+   "id": "crpc498",
+   "title": "s.498 Cr.P.C.: amount of bond",
+   "text": "The bond must \"not be excessive\"; the High Court or Court of Session may direct bail or reduce it.",
+   "source_url": "https://data.jpp.org.pk/ur/entity/tixyqtmkqik?page=175",
+   "checked_on": "2026-12-12",
+   "status": "verified"
+  },
+  {
+   "id": "crpc498A",
+   "title": "s.498A Cr.P.C.",
+   "text": "No bail for a person not in custody, not present in court, or against whom no case is registered.",
+   "source_url": "https://data.jpp.org.pk/ur/entity/tixyqtmkqik?page=175",
+   "checked_on": "2026-12-12",
+   "status": "verified"
+  },
+  {
+   "id": "crpc417",
+   "title": "s.417 Cr.P.C.: appeal against acquittal",
+   "text": "(1) State appeal; (2) complaint cases need special leave; (2A) aggrieved person \"may, within thirty days, file an appeal\"; (3) special leave not entertained after \"sixty days\"; (5) listed sexual-offence appeals to be decided within six months.",
+   "source_url": "https://data.jpp.org.pk/ur/entity/tixyqtmkqik?page=156",
+   "checked_on": "2026-12-12",
+   "status": "verified"
+  }
+ ]
+}

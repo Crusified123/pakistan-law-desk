@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Free research aid for Pakistani lawyers, judges and students. Not legal advice.">
+<meta name="theme-color" content="#0f6b4f">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Pakistan Law Desk</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<header>
+  <div class="head-row">
+    <h1><span data-i18n="app_name">Pakistan Law Desk</span> <span class="tag" data-i18n="draft_tag">v1.0</span></h1>
+    <button id="lang" type="button" class="lang" aria-label="Switch language" lang="ur">اردو</button>
+  </div>
+  <p data-i18n="tagline">Free research aid for lawyers, judges and students.</p>
+</header>
+<div id="ur-banner" class="banner hide" role="note" data-i18n="draft_banner">Urdu text is a draft awaiting review.</div>
+<div id="update" class="banner hide" role="status"><span data-i18n="update_ready">A new version is available.</span> <button type="button" id="reload" data-i18n="reload">Reload</button></div>
+
+<nav aria-label="Sections"><div role="tablist" id="tabs" class="tabs">
+  <button role="tab" id="t-limit" aria-controls="limit" aria-selected="true" data-i18n="tab_limit">Limitation check</button>
+  <button role="tab" id="t-checks" aria-controls="checks" aria-selected="false" tabindex="-1" data-i18n="tab_checklists">Checklists</button>
+  <button role="tab" id="t-sources" aria-controls="sources" aria-selected="false" tabindex="-1" data-i18n="tab_sources">Official sources</button>
+  <button role="tab" id="t-cites" aria-controls="cites" aria-selected="false" tabindex="-1" data-i18n="tab_citations">Citations</button>
+  <button role="tab" id="t-gloss" aria-controls="gloss" aria-selected="false" tabindex="-1" data-i18n="tab_glossary">Glossary</button>
+  <button role="tab" id="t-feedback" aria-controls="feedback" aria-selected="false" tabindex="-1" data-i18n="tab_feedback">Feedback</button>
+  <button role="tab" id="t-about" aria-controls="about" aria-selected="false" tabindex="-1" data-i18n="tab_about">About</button>
+</div></nav>
+
+<main id="main" tabindex="-1">
+  <p class="notice" data-i18n="not_advice">General information only, not legal advice. Verify every point against the official text.</p>
+  <p class="notice en-only hide" data-i18n="content_en">Legal content is in English for now; an Urdu version will follow review.</p>
+
+  <section role="tabpanel" id="limit" aria-labelledby="t-limit" class="card">
+    <h2 data-i18n="tab_limit">Limitation check</h2>
+    <form id="limit-form" novalidate>
+      <label for="claim" data-i18n="claim_type">Type of claim</label>
+      <select id="claim" required></select>
+      <p id="claim-info" class="small" aria-live="polite"></p>
+      <label for="trigger" id="trigger-label" data-i18n="trigger_date">Trigger date (see the rule above)</label>
+      <input type="date" id="trigger" required aria-describedby="date-hint">
+      <label for="filing" data-i18n="filing_date">Date you intend to file (optional)</label>
+      <input type="date" id="filing" aria-describedby="date-hint">
+      <p id="date-hint" class="small" data-i18n="date_hint">If no date picker appears, type the date as yyyy-mm-dd.</p>
+      <button type="submit" class="primary" data-i18n="calc">Calculate</button>
+    </form>
+    <div id="limit-out" aria-live="polite"></div>
+  </section>
+
+  <section role="tabpanel" id="checks" aria-labelledby="t-checks" class="card" hidden></section>
+  <section role="tabpanel" id="sources" aria-labelledby="t-sources" class="card" hidden></section>
+  <section role="tabpanel" id="cites" aria-labelledby="t-cites" class="card" hidden></section>
+  <section role="tabpanel" id="gloss" aria-labelledby="t-gloss" class="card" hidden></section>
+
+  <section role="tabpanel" id="feedback" aria-labelledby="t-feedback" class="card" hidden>
+    <h2 data-i18n="tab_feedback">Feedback</h2>
+    <p class="small" data-i18n="fb_intro">Report an error or suggest a correction. Nothing is sent by this app: you choose to open your own mail app or save a text file. Do not include client names or case details.</p>
+    <form id="fb-form" novalidate>
+      <label for="fb-topic" data-i18n="fb_topic">Topic</label>
+      <select id="fb-topic">
+        <option value="error" data-i18n="fb_error">Error in content</option>
+        <option value="source" data-i18n="fb_source">Broken or better source</option>
+        <option value="urdu" data-i18n="fb_urdu">Urdu translation</option>
+        <option value="other" data-i18n="fb_other">Other</option>
+      </select>
+      <label for="fb-text" data-i18n="fb_text">Your message</label>
+      <textarea id="fb-text" rows="5" maxlength="2000"></textarea>
+      <div class="row">
+        <button type="button" id="fb-mail" class="primary" data-i18n="fb_mail">Open in mail app</button>
+        <button type="button" id="fb-save" data-i18n="fb_save">Save as text file</button>
+      </div>
+      <p id="fb-msg" class="small" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <section role="tabpanel" id="about" aria-labelledby="t-about" class="card" hidden>
+    <h2 data-i18n="tab_about">About</h2>
+    <ul>
+      <li data-i18n="about_1">Version 1.0, content checked on 12–13 December 2026.</li>
+      <li data-i18n="offline">Works offline after the first visit. Stores nothing and sends nothing.</li>
+      <li data-i18n="about_3">Each entry shows its status (verified, partly verified, unverified), its source and the date it was checked.</li>
+      <li data-i18n="about_4">Statute text is summarised with short quoted phrases. Always read the official text.</li>
+    </ul>
+  </section>
+</main>
+<footer data-i18n="footer">Not legal advice. The maintainer is not responsible for reliance on this tool without checking the official text.</footer>
+<script src="app.js"></script>
+</body>
+</html>

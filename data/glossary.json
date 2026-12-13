@@ -1,0 +1,175 @@
+{
+ "note": "Working draft. Urdu terms are [TO REVIEW] until a fluent reviewer approves them.",
+ "terms": [
+  {
+   "id": "bail",
+   "title": "Bail",
+   "text": "Release from custody on a bond, with or without sureties.",
+   "urdu": "ضمانت",
+   "urdu_status": "to_review",
+   "source_url": "",
+   "checked_on": "2026-12-12",
+   "status": "unverified"
+  },
+  {
+   "id": "prearrest",
+   "title": "Pre-arrest bail",
+   "text": "Bail granted before arrest, on the accused appearing in court.",
+   "urdu": "قبل از گرفتاری ضمانت",
+   "urdu_status": "to_review",
+   "source_url": "",
+   "checked_on": "2026-12-12",
+   "status": "unverified"
+  },
+  {
+   "id": "postarrest",
+   "title": "Post-arrest bail",
+   "text": "Bail sought after arrest.",
+   "urdu": "بعد از گرفتاری ضمانت",
+   "urdu_status": "to_review",
+   "source_url": "",
+   "checked_on": "2026-12-12",
+   "status": "unverified"
+  },
+  {
+   "id": "surety",
+   "title": "Surety",
+   "text": "A person who guarantees the accused's appearance.",
+   "urdu": "ضامن",
+   "urdu_status": "to_review",
+   "source_url": "",
+   "checked_on": "2026-12-12",
+   "status": "unverified"
+  },
+  {
+   "id": "bond",
+   "title": "Bond",
+   "text": "The written undertaking given for bail.",
+   "urdu": "مچلکہ",
+   "urdu_status": "to_review",
+   "source_url": "",
+   "checked_on": "2026-12-12",
+   "status": "unverified"
+  },
+  {
+   "id": "habeas",
+   "title": "Habeas corpus",
+   "text": "Petition for production of a detained person and release if detention is unlawful.",
+   "urdu": "حبسِ بے جا کی درخواست",
+   "urdu_status": "to_review",
+   "source_url": "",
+   "checked_on": "2026-12-12",
+   "status": "unverified"
+  },
+  {
+   "id": "fir",
+   "title": "First Information Report (FIR)",
+   "text": "The police record of a cognizable offence.",
+   "urdu": "ابتدائی اطلاعی رپورٹ (ایف آئی آر)",
+   "urdu_status": "to_review",
+   "source_url": "",
+   "checked_on": "2026-12-12",
+   "status": "unverified"
+  },
+  {
+   "id": "acquittal",
+   "title": "Acquittal",
+   "text": "A finding that the accused is not guilty.",
+   "urdu": "بریت",
+   "urdu_status": "to_review",
+   "source_url": "",
+   "checked_on": "2026-12-12",
+   "status": "unverified"
+  },
+  {
+   "id": "limitation",
+   "title": "Limitation",
+   "text": "The time allowed by law to file a suit, appeal or application.",
+   "urdu": "میعاد / حدِ سماعت",
+   "urdu_status": "to_review",
+   "source_url": "",
+   "checked_on": "2026-12-12",
+   "status": "unverified"
+  },
+  {
+   "id": "condonation",
+   "title": "Condonation of delay",
+   "text": "The court excusing a late appeal or application on sufficient cause.",
+   "urdu": "تاخیر سے درگزر",
+   "urdu_status": "to_review",
+   "source_url": "",
+   "checked_on": "2026-12-12",
+   "status": "unverified"
+  },
+  {
+   "id": "cause",
+   "title": "Cause of action",
+   "text": "The facts that give a right to sue.",
+   "urdu": "وجہِ دعویٰ",
+   "urdu_status": "to_review",
+   "source_url": "",
+   "checked_on": "2026-12-12",
+   "status": "unverified"
+  },
+  {
+   "id": "instrument",
+   "title": "Instrument",
+   "text": "A written document creating or affecting rights.",
+   "urdu": "دستاویز",
+   "urdu_status": "to_review",
+   "source_url": "",
+   "checked_on": "2026-12-12",
+   "status": "unverified"
+  },
+  {
+   "id": "further",
+   "title": "Further inquiry",
+   "text": "Where guilt is not clear and the case needs more examination.",
+   "urdu": "مزید انکوائری",
+   "urdu_status": "to_review",
+   "source_url": "",
+   "checked_on": "2026-12-12",
+   "status": "unverified"
+  },
+  {
+   "id": "prohibitory",
+   "title": "Prohibitory clause",
+   "text": "The part of s.497(1) covering offences punishable with death, life or ten years.",
+   "urdu": "ممانعتی شق",
+   "urdu_status": "to_review",
+   "source_url": "",
+   "checked_on": "2026-12-12",
+   "status": "unverified"
+  },
+  {
+   "id": "guardian",
+   "title": "Guardian Court",
+   "text": "The court deciding custody and guardianship of minors.",
+   "urdu": "گارڈین عدالت",
+   "urdu_status": "to_review",
+   "source_url": "",
+   "checked_on": "2026-12-12",
+   "status": "unverified"
+  },
+  {
+   "id": "khula",
+   "title": "Khula",
+   "text": "Dissolution of marriage at the wife's instance, usually with return or waiver of dower.",
+   "urdu": "خلع",
+   "urdu_status": "to_review",
+   "source_url": "",
+   "checked_on": "2026-12-13",
+   "status": "unverified"
+  },
+  {
+   "id": "haqmehr",
+   "title": "Haq Mehr (dower)",
+   "text": "The sum or property the husband owes the wife under the marriage contract, prompt or deferred.",
+   "urdu": "حق مہر",
+   "urdu_status": "to_review",
+   "source_url": "",
+   "checked_on": "2026-12-13",
+   "status": "unverified"
+  }
+ ]
+}
